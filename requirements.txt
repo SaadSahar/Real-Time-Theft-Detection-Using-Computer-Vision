@@ -1,0 +1,18 @@
+# Real-Time Theft Detection System Dependencies
+
+# Deep Learning
+ultralytics>=8.0.0
+
+# Computer Vision
+opencv-python>=4.5.0
+numpy>=1.21.0
+shapely>=2.0.0
+
+# GUI
+Pillow>=9.0.0
+
+# Telegram
+pyTelegramBotAPI>=4.0.0
+
+# Environment
+python-dotenv>=1.0.0
